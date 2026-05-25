@@ -1,0 +1,10 @@
+Upload these files to the root of your GitHub repo:
+- ops-control-centre.html
+- vercel.json
+
+If deploying on Vercel:
+- Framework preset: Other
+- Build command: leave empty
+- Output directory: leave empty
+
+Your app entry file is ops-control-centre.html.
